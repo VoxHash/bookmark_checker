@@ -8,7 +8,7 @@ Browser-Bookmark Checker is a cross-platform desktop application for merging and
 
 ### Is it free and open source?
 
-Yes, Browser-Bookmark Checker is open source and free to use under the MIT License.
+Yes, Browser-Bookmark Checker is open source and free to use under the GNU GPL v3 or later (GPL-3.0-or-later). See [LICENSE](../LICENSE) and [NOTICE](../NOTICE).
 
 ### Does it send my data anywhere?
 

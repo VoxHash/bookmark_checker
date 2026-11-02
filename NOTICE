@@ -1,0 +1,54 @@
+BrowserBookmarkChecker
+Copyright (C) 2025-2026 VoxHash Technologies <contact@voxhash.dev>
+
+SPDX-License-Identifier: GPL-3.0-or-later
+
+This program is free software: you can redistribute it and/or modify it
+under the terms of the GNU General Public License as published by the
+Free Software Foundation, either version 3 of the License, or (at your
+option) any later version. See the LICENSE file for the full text.
+
+------------------------------------------------------------------------------
+Why GPL-3.0 (not MIT)
+------------------------------------------------------------------------------
+This project’s GUI depends on PyQt6. The free PyPI distribution of PyQt6 is
+licensed under GPL-3.0-only (Riverbank Computing; commercial PyQt is also
+available). GitHub Release artifacts built with PyInstaller --onefile embed
+PyQt6 into a single binary. That binary is a combined work that must be
+distributed under GPL-compatible terms with corresponding source available.
+
+Declaring this project as MIT alone while shipping those binaries would
+misstate the terms that apply to redistributors of the combined application.
+
+------------------------------------------------------------------------------
+Third-party runtime components (typical pip / binary bundle)
+------------------------------------------------------------------------------
+Name              Typical license (verify with your installed versions)
+----              ------------------------------------------------------
+PyQt6             GPL-3.0-only (or Riverbank commercial)
+PyQt6-Qt6         LGPL v3 (Qt libraries shipped for PyQt6 wheels; confirm
+                  the exact Qt modules you ship)
+PyQt6-sip         BSD-2-Clause
+rapidfuzz         MIT
+beautifulsoup4    MIT
+soupsieve         MIT (beautifulsoup4 dependency)
+
+PyInstaller is used only as a build tool. Bundles do not need to inherit
+PyInstaller’s license for the application code; dependency licenses still
+apply (see https://pyinstaller.org/en/stable/license.html).
+
+When redistributing binaries, include this NOTICE, the project LICENSE
+(GPL-3.0), and retain upstream copyright/license notices for bundled
+third-party components. Offer Corresponding Source for the combined work
+as required by GPLv3 (the public git repository at the matching tag
+normally satisfies this when binaries are built from that tag).
+
+------------------------------------------------------------------------------
+Permissive project license + fewer binary obligations (optional path)
+------------------------------------------------------------------------------
+PySide6 (Qt for Python) is available under LGPL-3.0 (and GPL options).
+Projects that need a permissive SPDX for *their* code while still shipping
+a Qt GUI often use PySide6 instead of PyQt6 and meet LGPL library
+obligations for the binding/Qt libraries. This repository currently uses
+PyQt6; switching bindings is a separate engineering decision, not required
+for this license accuracy fix.

@@ -1,7 +1,7 @@
 # Browser-Bookmark Checker
 
 [![Python Version](https://img.shields.io/badge/python-3.11%2B-blue.svg)](https://www.python.org/downloads/)
-[![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![License: GPL-3.0-or-later](https://img.shields.io/badge/license-GPL--3.0--or--later-blue.svg)](LICENSE)
 [![Code style: black](https://img.shields.io/badge/code%20style-black-000000.svg)](https://github.com/psf/black)
 [![Ruff](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json)](https://github.com/astral-sh/ruff)
 
@@ -167,7 +167,9 @@ Please report vulnerabilities via [SECURITY.md](SECURITY.md).
 
 ## 📄 License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the **GNU General Public License v3.0 or later** (GPL-3.0-or-later). See [LICENSE](LICENSE) and [NOTICE](NOTICE) for details.
+
+The GUI depends on **PyQt6** (GPL-3.0-only on PyPI, or Riverbank commercial). PyInstaller release binaries embed PyQt6; redistributors of those combined binaries must follow GPLv3 terms (including Corresponding Source). Third-party notices are in [NOTICE](NOTICE).
 
 ## 📞 Support
 
@@ -187,5 +189,5 @@ See [SUPPORT.md](SUPPORT.md) for more support options.
 
 ---
 
-**Version**: 1.1.1  
+**Version**: 1.1.2  
 **Maintained by**: VoxHash Technologies

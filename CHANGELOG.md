@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.2] - 2026-11-01
+
+### Changed
+- License: project SPDX corrected from MIT to **GPL-3.0-or-later** to match PyQt6 (GPL-3.0-only) and PyInstaller `--onefile` binary releases that embed PyQt6
+- Added [NOTICE](NOTICE) with third-party dependency license notes and redistribution implications for combined binaries
+- README / FAQ / `pyproject.toml` license badge and metadata updated to match
+
 ## [1.1.1] - 2026-10-05
 
 ### Fixed
@@ -60,7 +67,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Type checking configuration updated for all dependencies
 - Python compatibility (removed `strict=False` from zip)
 
-[Unreleased]: https://github.com/VoxHash/BrowserBookmarkChecker/compare/v1.1.1...HEAD
+[Unreleased]: https://github.com/VoxHash/BrowserBookmarkChecker/compare/v1.1.2...HEAD
+[1.1.2]: https://github.com/VoxHash/BrowserBookmarkChecker/compare/v1.1.1...v1.1.2
 [1.1.1]: https://github.com/VoxHash/BrowserBookmarkChecker/compare/v1.1.0...v1.1.1
 [1.1.0]: https://github.com/VoxHash/BrowserBookmarkChecker/compare/v1.0.0...v1.1.0
 [1.0.0]: https://github.com/VoxHash/BrowserBookmarkChecker/releases/tag/v1.0.0
